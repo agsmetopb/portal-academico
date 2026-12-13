@@ -132,11 +132,11 @@ export const disciplines: Discipline[] = [
     },
   },
   {
-    slug: "iniciacao-cientifica",
+    slug: "Introdução a Computação" ,
     name: "Introdução a Computação (IC)",
     course: "ADS",
     code: "IC · 04",
-    summary: "Historia da Computação.",
+    summary: "Evolução da Computação.",
     eyebrow: "ADS · superior",
     color: "violet",
     levels: PERIODOS_ADS,
@@ -148,7 +148,9 @@ export const disciplines: Discipline[] = [
         { title: "3º Geração" },
       ],
       materiais: [
+        { title: "Plano de disciplina", url: "arquivos/plano de disciplina.pdf" },
         { title: "Modelo de projeto" },
+
         { title: "Normas para referências" },
         { title: "Ficha de leitura" },
       ],
