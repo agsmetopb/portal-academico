@@ -61,7 +61,7 @@ export default function Home() {
                 Material de aula, <span className="text-[#1d4ed8]">sem perder tempo.</span>
               </h1>
               <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
-                Um espaço direto para acompanhar as disciplinas do Prof. Dr. Arlindo GSB Neto — do primeiro slide à prova anterior.
+                Um espaço direto para acompanhar as disciplinas ministradas pelo Prof. Dr. Arlindo GSB Neto — do primeiro slide à prova anterior.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <ScrollLink to="disciplinas" className="rounded-full bg-[#1d4ed8] px-5 py-3 text-sm font-bold text-white shadow-[4px_4px_0_#f3c969] transition hover:translate-y-0.5">
