@@ -133,7 +133,7 @@ export const disciplines: Discipline[] = [
   },
   {
     slug: "iniciacao-cientifica",
-    name: "INtrodução a Computação (IC)",
+    name: "Introdução a Computação (IC)",
     course: "ADS",
     code: "IC · 04",
     summary: "Historia da Computação.",
