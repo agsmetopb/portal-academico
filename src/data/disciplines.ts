@@ -133,19 +133,19 @@ export const disciplines: Discipline[] = [
   },
   {
     slug: "iniciacao-cientifica",
-    name: "Iniciação Científica (IC)",
+    name: "INtrodução a Computação (IC)",
     course: "ADS",
     code: "IC · 04",
-    summary: "Métodos para transformar uma pergunta em investigação, projeto e comunicação científica.",
+    summary: "Historia da Computação.",
     eyebrow: "ADS · superior",
     color: "violet",
     levels: PERIODOS_ADS,
     turmas: [],
     resources: {
       slides: [
-        { title: "Pergunta e hipótese" },
-        { title: "Pesquisa bibliográfica" },
-        { title: "Como apresentar resultados" },
+        { title: "1º Geração" },
+        { title: "2º Geração" },
+        { title: "3º Geração" },
       ],
       materiais: [
         { title: "Modelo de projeto" },
@@ -153,7 +153,7 @@ export const disciplines: Discipline[] = [
         { title: "Ficha de leitura" },
       ],
       provas: [
-        { title: "Atividade — problema de pesquisa" },
+        { title: "Atividade — Exercicios" },
         { title: "Avaliação final" },
       ],
     },
